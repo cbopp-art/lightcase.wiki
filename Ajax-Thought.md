@@ -1,4 +1,4 @@
-I didn't see a way to load live content into the lightbox without using an iFrame so I cobbled something together.  Maybe this helps someone, maybe there's a better way.....  
+I didn't see a way to load live content into the lightbox without using an iFrame so I cobbled something together.  Maybe this helps someone, maybe there's a better way.....  of which there is at the bottom of this entry.
 
 The link  
 ```
@@ -26,5 +26,21 @@ jQuery(document).ready(function ($) {
             }  
         }  
     });  
+});
+```
+
+The Better Way  
+
+```
+<a id="myElement" href="link-to-source">Simple AJAX Load</a>
+```
+
+```javascript
+$("#myElement").lightcase({
+        type: "ajax",
+        ajax: {
+            type : "get",
+            dataType : "html"
+        }
 });
 ```
